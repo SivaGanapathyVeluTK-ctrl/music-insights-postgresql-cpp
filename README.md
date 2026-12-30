@@ -114,21 +114,19 @@ Main tables:
 Screenshots of the console interface and implemented modules are included below.
 
 ### Main Menu
-![Main Menu](screenshots/main-menu.png)
+![Main Menu](user-interface/Screenshot%202026-12-31%20002850.png)
 
 ### Music Search
-![Music Search](screenshots/music-search.png)
+![Music Search](user-interface/Screenshot%202026-12-31%20002915.png)
 
 ### Popularity Analysis
-![Popularity Analysis](screenshots/popularity-analysis.png)
+![Popularity Analysis](user-interface/Screenshot%202026-12-31%20003320.png)
 
 ### Genre Analysis
-![Genre Analysis](screenshots/genre-analysis.png)
+![Genre Analysis](user-interface/Screenshot%202026-12-31%20003245.png)
 
 ### Artist Analytics
-![Artist Analytics](screenshots/artist-analytics.png)
-
-*Replace the image paths above with the actual screenshot filenames uploaded to your repository.*
+![Artist Analytics](user-interface/Screenshot%202026-12-31%20003320.png)
 
 ## How to Run
 
@@ -150,7 +148,10 @@ Screenshots of the console interface and implemented modules are included below.
 
 **Note:** Configure your own database credentials. Do not upload passwords or other sensitive connection details to GitHub.
 
-## Dataset
+## Dataset Source
+**Dataset Links:**
+- [Hugging Face](https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset)
+The dataset is used for educational purposes and SQL-based music data analysis. The original dataset is not included in this repository.
 
 
 ## Learning Outcomes
