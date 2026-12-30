@@ -123,10 +123,10 @@ Screenshots of the console interface and implemented modules are included below.
 ![Popularity Analysis](user-interface/Screenshot%202026-12-31%20003320.png)
 
 ### Genre Analysis
-![Genre Analysis](user-interface/Screenshot%202026-12-31%20003245.png)
+![Genre Analysis](user-interface/Screenshot%202026-12-31%20003556.png)
 
 ### Artist Analytics
-![Artist Analytics](user-interface/Screenshot%202026-12-31%20003320.png)
+![Artist Analytics](user-interface/Screenshot%202026-12-31%20003634.png)
 
 ## How to Run
 
